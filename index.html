@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <div class="comment">
+        <div class="votes">
+            <button class="plus">+</button>
+            <span class="count">12</span>
+            <button class="minus">-</button>
+        </div>
+
+        <div class="body">
+            <div class="top">
+                <img src="curly.png" class="img">
+                <span class="name">amyrobson</span>
+                <span class="time">1 month ago</span>
+                <button class="reply">Reply</button>
+            </div>
+            <p class="msg">
+                Impressivel Though it seems the drag feature could be improved. But overall it looks incredible. You've nailed the design and the responsiveness at various breakpoints works really well.
+            </p>
+        </div>
+    </div>
+
+    <div class="comment">
+        <div class="votes">
+            <button class="plus">+</button>
+            <span class="count">5</span>
+            <button class="minus">-</button>
+        </div>
+
+        <div class="body">
+            <div class="top">
+                <img src="blond.png" class="img">
+                <span class="name">maxblagun</span>
+                <span class="time">2 weeks ago</span>
+                <button class="reply">Reply</button>
+            </div>
+            <p class="msg">
+                Woah, your project looks awesome! How long have you been coding for? I'm still new, but think I want to dive into React as well soon. Perhaps you can give me an insight on where I can learn React? Thanks!
+            </p>
+        </div>
+    </div>
+
+    <div class="replies">
+        <div class="line"></div>
+
+        <div class="list">
+            <div class="comment">
+                <div class="votes">
+                    <button class="plus">+</button>
+                    <span class="count">4</span>
+                    <button class="minus">-</button>
+                </div>
+
+                <div class="body">
+                    <div class="top">
+                        <img src="black.png" class="img">
+                        <span class="name">ramsesmiron</span>
+                        <span class="time">1 week ago</span>
+                        <button class="reply">Reply</button>
+                    </div>
+                    <p class="msg">
+                        <span class="tag">@maxblagun</span>
+                        If you're still new. I'd recommend focusing on the fundamentals of HTML, CSS, and JS before considering React. It's very tempting to jump ahead but lay a solid foundation first.
+                    </p>
+                </div>
+            </div>
+
+            <div class="comment">
+                <div class="votes">
+                    <button class="plus">+</button>
+                    <span class="count">2</span>
+                    <button class="minus">-</button>
+                </div>
+
+                <div class="body">
+                    <div class="top">
+                        <img src="blond1.png" class="img">
+                        <span class="name">juliusomo</span>
+                        <span class="me">you</span>
+                        <span class="time">2 days ago</span>
+
+                        <div class="ctrl">
+                            <button class="del">Delete</button>
+                            <button class="edit">Edit</button>
+                        </div>
+                    </div>
+                    <p class="msg">
+                        <span class="tag">@ramsesmiron</span>
+                        I couldn't agree more with this. Everything moves so fast and it always seems like everyone knows the newest library / framework. But the fundamentals are what stay constant.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="new">
+        <img src="blond1.png" class="img">
+        <textarea placeholder="Add a comment..."></textarea>
+        <button class="send">SEND</button>
+    </div>
+
+</div>
+<script src="index.js"></script>
+</body>
+</html>
